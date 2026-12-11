@@ -33,7 +33,7 @@ We build reusable software, tools, and educational resources that support resear
 
 📖 **Google Scholar** https://scholar.google.com/citations?user=V4w58YEAAAAJ&hl=en
 
-▶️ **YouTube:** [https://[youtube.com/@portage51](https://www.youtube.com/@sketchyneuronsltd)](https://www.youtube.com/@sketchyneuronsltd)
+▶️ **YouTube:** (https://www.youtube.com/@sketchyneuronsltd)
 
 💼 **LinkedIn** https://www.linkedin.com/in/bensainsbury/
 
