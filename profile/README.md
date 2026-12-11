@@ -1,8 +1,8 @@
-# Portage 51
+# Sketchy Neurons
 
 ## Open-source AI for Simulation, Learning & Interactive Media
 
-Portage 51 is an open-source research and development organization focused on simulation, artificial intelligence, extended reality (XR), and interactive digital media.
+Sketchy Neurons is an open-source research and development organization focused on simulation, artificial intelligence, extended reality (XR), and interactive digital media.
 
 We build reusable software, tools, and educational resources that support research, learning, and innovation.
 
@@ -27,7 +27,7 @@ We build reusable software, tools, and educational resources that support resear
   
 ### Research & Community
 
-🌐 **Website:** https://portage51.com
+🌐 **Website:** https://sketchyneurons.com
 
 🎓 **ORCID:** [https://orcid.org/](https://orcid.org/0000-0002-2394-4026)
 
